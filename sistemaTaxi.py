@@ -17,7 +17,7 @@ class Transporte(ABC):
     def __init__(self, quantidade_passageiros):
         self.__quantidade_passageiros = quantidade_passageiros
 
-    # Método para consultar passageiros
+
     def consultar_passageiros(self):
         return self.__quantidade_passageiros
 
@@ -29,8 +29,6 @@ class Transporte(ABC):
     def iniciar_viagem(self):
         pass
 
-
-# Classe Onibus
 class Onibus(Transporte):
 
     def calcular_tarifa(self):
@@ -40,7 +38,6 @@ class Onibus(Transporte):
         return "Viagem de ônibus iniciada!"
 
 
-# Classe Metro
 class Metro(Transporte):
 
     def calcular_tarifa(self):
@@ -50,7 +47,6 @@ class Metro(Transporte):
         return "Viagem de metrô iniciada!"
 
 
-# Classe Taxi
 class Taxi(Transporte):
 
     def calcular_tarifa(self):
@@ -60,19 +56,16 @@ class Taxi(Transporte):
         return "Corrida de táxi iniciada!"
 
 
-# Entrada de dados
 passageiros_onibus = int(input("Quantidade de passageiros do ônibus: "))
 passageiros_metro = int(input("Quantidade de passageiros do metrô: "))
 passageiros_taxi = int(input("Quantidade de passageiros do táxi: "))
 
 
-# Criação dos objetos
 onibus = Onibus(passageiros_onibus)
 metro = Metro(passageiros_metro)
 taxi = Taxi(passageiros_taxi)
 
 
-# Exibição dos resultados
 print("\n--- Sistema de Transporte ---")
 
 print("\nÔnibus:")
